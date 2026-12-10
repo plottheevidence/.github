@@ -10,8 +10,9 @@ Every video we publish is backed by primary public datasets, complete Python ana
 
 | Episode | Topic | Repository | Interactive Explorer |
 | :---: | :--- | :--- | :--- |
-| **EP01** | **Major vs. University**: What 2026 Federal Data Reveals About College ROI | [`ep01-college-roi`](https://github.com/plottheevidence/ep01-college-roi) | [Launch 77-Major Explorer](https://plottheevidence.github.io/ep01-college-roi/77_major_explorer.html) |
+| **EP01** | **Major vs. University**: What 2026 Federal Data Reveals About College ROI | [`ep01-college-roi`](https://github.com/plottheevidence/ep01-college-roi) | [Launch 77-Major Explorer](https://plottheevidence.com/ep01-college-roi/77_major_explorer.html) |
 
 ---
 
+- **Website**: [https://plottheevidence.com](https://plottheevidence.com)
 - **YouTube**: [https://www.youtube.com/@plottheevidence](https://www.youtube.com/@plottheevidence)
